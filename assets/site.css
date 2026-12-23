@@ -433,6 +433,10 @@ footer .copy { border-top: 1px solid rgba(255,255,255,.1); margin-top: 34px; pad
   .cta-band { padding: 30px 20px; }
   table { display: block; overflow-x: auto; }
   th, td { padding: 10px 12px; }
+  .ptable { font-size: 14px; }
+  .ptable th, .ptable td { padding: 10px 6px; }
+  .ptable th { font-size: 13px; }
+  .ptable td:first-child, .ptable th:first-child { padding-left: 12px; }
   .cta-band > *, .guide > *, .toc { min-width: 0; }
   .tier { flex-direction: column; align-items: flex-start; gap: 8px; margin-right: 0 !important; }
   .whytxt h3 { font-size: 22px; }
