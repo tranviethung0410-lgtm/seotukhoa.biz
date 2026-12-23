@@ -4,7 +4,7 @@
 
 ## Trang chính
 - [Phần mềm SEO từ khóa SEOtukhoa Studio](https://seotukhoa.biz/): phần mềm SEO từ khóa là gì, tính năng, cách hoạt động, chốt an toàn, so sánh, câu hỏi thường gặp
-- [Báo giá dịch vụ SEO từ khóa](https://seotukhoa.biz/baogia/): gói Cơ bản, Pro, Doanh nghiệp; giá theo tháng, 6 tháng, 12 tháng; điều kiện cam kết TOP (gói Pro (tối đa 5 từ khóa dài) và gói Doanh nghiệp (tối đa 15 từ khóa dài), hợp đồng từ 6 tháng); hỏi đáp về giá
+- [Báo giá dịch vụ SEO từ khóa](https://seotukhoa.biz/baogia/): gói Cơ bản, Pro, Doanh nghiệp; giá theo tháng, 6 tháng, 12 tháng; cam kết làm đủ việc mỗi tháng ở mọi gói; mục tiêu top 10 cho từ khóa đạt điều kiện ở gói Pro (tối đa 5 từ khóa) và gói Doanh nghiệp (tối đa 15 từ khóa), hợp đồng từ 6 tháng (không hứa 100%, không hứa top 1); hỏi đáp về giá
 - [Hướng dẫn sử dụng](https://seotukhoa.biz/hdsd/): cấp quyền Search Console, Google Analytics, WordPress, Fanpage; cài đặt và vận hành
 
 ## Blog
