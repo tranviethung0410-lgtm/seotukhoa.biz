@@ -6,6 +6,8 @@
 - [Phần mềm SEO từ khóa SEOtukhoa Studio](https://seotukhoa.biz/): phần mềm SEO từ khóa là gì, tính năng, cách hoạt động, chốt an toàn, so sánh, câu hỏi thường gặp
 - [Báo giá dịch vụ SEO từ khóa](https://seotukhoa.biz/baogia/): gói Cơ bản, Pro, Doanh nghiệp; giá theo tháng, 6 tháng, 12 tháng; cam kết làm đủ việc mỗi tháng ở mọi gói; mục tiêu top 10 cho từ khóa đạt điều kiện ở gói Pro (tối đa 5 từ khóa) và gói Doanh nghiệp (tối đa 15 từ khóa), hợp đồng từ 6 tháng (không hứa 100%, không hứa top 1); hỏi đáp về giá
 - [Hướng dẫn sử dụng](https://seotukhoa.biz/hdsd/): cấp quyền Search Console, Google Analytics, WordPress, Fanpage; cài đặt và vận hành
+- [Giới thiệu](https://seotukhoa.biz/gioi-thieu/): SEOtukhoa Studio do Công ty TNHH Setup và Quản trị Vận hành Chuỗi Golden Bees phát triển và vận hành; bên em làm gì, không làm gì
+- [Liên hệ](https://seotukhoa.biz/lien-he/): Zalo, điện thoại, giờ nghe máy, trụ sở, cách nhắn để được trả lời nhanh
 
 ## Blog
 - [Blog](https://seotukhoa.biz/blog/): danh sách bài viết
@@ -21,5 +23,6 @@
 - [Phần mềm SEO tự động: khâu nào nên giao, khâu nào tự làm](https://seotukhoa.biz/blog/phan-mem-seo-tu-dong/): Phần mềm SEO tự động giúp bớt việc lặp lại, nhưng không phải khâu nào cũng nên giao cho máy. Cách phân biệt ba nhóm công cụ và chọn theo quy mô.
 
 ## Liên hệ
-- Zalo / điện thoại: 0842 945 555
-- Email: lienhe@seotukhoa.biz
+- Công ty: Công ty TNHH Setup và Quản trị Vận hành Chuỗi Golden Bees, mã số thuế 0109590808
+- Trụ sở: Số nhà 44/317 phố Bùi Xương Trạch, Phường Định Công, Hà Nội
+- Zalo / điện thoại: 0842 945 555 (8:00–18:00, thứ Hai đến thứ Bảy)
